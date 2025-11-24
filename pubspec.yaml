@@ -1,0 +1,37 @@
+name: workout_challenge
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  carousel_slider_plus: ^7.1.1
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.5.2
+
+dev_dependencies:
+  flutter_launcher_icons:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter_launcher_icons:
+  adaptive_icon_background: '#5F825C'
+  adaptive_icon_foreground: "assets/icons/logo.png"
+  image_path: "assets/icons/logo.png"
+  android: "ic_launcher"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+
+flutter:
+  uses-material-design: true
+  assets: 
+    - assets/images/
+  fonts:
+    - family: 'Poppins'
+      fonts:
+        - asset: 'assets/fonts/Poppins-Regular.ttf'
+    - family: 'Nunito'
+      fonts:
+        - asset: 'assets/fonts/Nunito-Bold.ttf'
